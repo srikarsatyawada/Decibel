@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/hero-mixer-popover.png" alt="Decibel Control Center per-app volume mixer popover" width="88%" />
+  <img src="docs/demo/decibel-demo.gif" alt="Decibel Control Center per-app volume mixer demo" width="88%" />
 </p>
 
 ---
@@ -66,7 +66,13 @@ Switch your system output device inline and solo any app to instantly dim everyt
 
 ## Installation
 
-### Option 1: Download Prebuilt Release (Recommended)
+### Option 1: Install via Homebrew (Recommended)
+
+```bash
+brew install --cask srikarsatyawada/tap/decibel
+```
+
+### Option 2: Download Prebuilt Release
 
 1. Download **`Decibel.dmg`** (or **`Decibel.zip`**) from the [Releases](https://github.com/srikarsatyawada/Decibel/releases) page.
 2. Open `Decibel.dmg` and drag **Decibel.app** into your **Applications** folder.
@@ -81,7 +87,7 @@ Switch your system output device inline and solo any app to instantly dim everyt
 >   xattr -cr /Applications/Decibel.app
 >   ```
 
-### Option 2: Build from Source
+### Option 3: Build from Source
 
 Requires Swift 6.0+ (Apple Command Line Tools or Xcode):
 

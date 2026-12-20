@@ -2,6 +2,12 @@
 
 All notable changes to Decibel are documented in this file.
 
+## [Unreleased]
+
+### Added
+- Automated 2x Retina demo video (`docs/demo/decibel-demo.mp4`) and README GIF (`docs/demo/decibel-demo.gif`) generator (`scripts/render-demo.swift`).
+- Homebrew Cask installation instructions (`brew install --cask srikarsatyawada/tap/decibel`), `.github/FUNDING.yml` (GitHub Sponsors & Ko-fi), and multi-channel launch kit (`docs/launch-kit/`).
+
 ## [v1.0.0] - 2026-12-20
 
 ### Added
